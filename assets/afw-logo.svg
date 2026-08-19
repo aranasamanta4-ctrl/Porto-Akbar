@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" role="img" aria-label="AFW logo">
+  <g fill="#17233a">
+    <path d="M10 57 31 13h13l21 44H52l-4-9H27l-4 9H10Zm22-20h11l-5.5-13L32 37Z"/>
+    <path d="M71 13h36v11H84v8h20v10H84v15H71V13Z"/>
+    <path d="M111 13h13l8 27 9-27h11l9 27 8-27h13l-15 44h-12l-9-25-9 25h-12l-14-44Z"/>
+  </g>
+  <g fill="#2d6db6">
+    <path d="m195 7 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z"/>
+    <circle cx="211" cy="38" r="3.5"/>
+  </g>
+</svg>
